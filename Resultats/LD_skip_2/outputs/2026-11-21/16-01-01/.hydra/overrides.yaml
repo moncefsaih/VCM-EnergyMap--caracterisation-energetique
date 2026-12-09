@@ -1,0 +1,12 @@
+- codec=vcmrs
+- ++codec.device=cpu
+- misc.device.nn_parts=cpu
+- ++codec.encoder_config.descriptor_mode=generate
+- ++codec.encoder_config.descriptor_overwrite=True
+- ++evaluator.overwrite_results=True
+- codec.experiment=_video_3_qp22_skip1_preset_slow
+- ++codec.encoder_config.qp=22
+- ++codec.encoder_config.preset=slow
+- dataset.config.root=/mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_3_skip1
+- dataset.config.dataset_name=video_3_skip1
+- dataset.config.annotation_file=/mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_3_skip1/annotations.json

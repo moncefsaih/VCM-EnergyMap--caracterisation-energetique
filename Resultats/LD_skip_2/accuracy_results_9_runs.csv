@@ -1,0 +1,10 @@
+log_file,dataset,qp,avg_bpp,end_accuracy,encode,decode,nn_task
+logs/video_1_qp22_skip1_preset_medium_run6.log,video_1_skip1,22,0.0130359,13.4809,142.839,88.9334,62.8624
+logs/video_1_qp32_skip1_preset_medium_run6.log,video_1_skip1,32,0.00542836,7.53368,138.298,89.6986,67.9948
+logs/video_1_qp42_skip1_preset_medium_run6.log,video_1_skip1,42,0.00245045,3.19728,134.886,88.8185,66.727
+logs/video_2_qp22_skip1_preset_medium_run6.log,video_2_skip1,22,0.00974453,7.68786,136.849,89.1458,65.9194
+logs/video_2_qp32_skip1_preset_medium_run6.log,video_2_skip1,32,0.00405394,5.51134,138.212,90.3445,67.953
+logs/video_2_qp42_skip1_preset_medium_run6.log,video_2_skip1,42,0.0019682,4.64519,135,88.7198,66.8574
+logs/video_3_qp22_skip1_preset_medium_run6.log,video_3_skip1,22,0.0115801,7.65702,141.119,88.6737,63.8309
+logs/video_3_qp32_skip1_preset_medium_run6.log,video_3_skip1,32,0.00479842,6.62374,139.051,88.6894,68.6776
+logs/video_3_qp42_skip1_preset_medium_run6.log,video_3_skip1,42,0.00214904,2.61727,134.464,86.9422,68.3826

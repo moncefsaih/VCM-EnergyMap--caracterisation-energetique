@@ -1,0 +1,53 @@
+[11/21 14:59:15 main_decoder]: Start decoding...
+[11/21 15:01:33 nnmanager]: NNManager: initializing ...
+[11/21 15:01:50 nnmanager]: Socket connected to port 35321
+[11/21 15:01:50 nnmanager]: Ready for next request
+[11/21 15:01:50 main_decoder]: Connect to NNManager on port 35321
+[11/21 15:01:50 main_decoder]: VCM bistream strucutre is on at decode stage 1.
+
+[11/21 15:01:51 main_decoder]: Read all bytes
+Parsing VCM units sample stream
+Parsing VCM units
+Parsing VCM NAL units
+Parsing VCM NAL unit SRD
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 1
+Parsing VCM NAL unit EOSS
+Writing restoration data
+Writing coded video data
+
+[11/21 15:01:51 main_decoder]: Picture 0
+  SPS0  PPS3  SEI  VCL0
+width 512
+height 192
+Picture 1
+  PPS7  VCL1
+
+[11/21 15:01:51 main_decoder]: 
+VVCSoftware: VTM Decoder Version 20.0 [Linux][GCC 12.5.0][64 bit] [SIMD=AVX2] 
+[WARNING] generic support for groups !=1 only for debug, do not use
+Warning: Level set to none, invalid or unknown value
+POC    0 LId:  0 TId: 0 ( IDR_N_LP, I-SLICE, QP 21 ) [DT  0.016] [L0] [L1] [OUT_PIC_SIZE   462,   172][:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    1 LId:  0 TId: 0 ( TRAIL, B-SLICE, QP 28 ) [DT  0.005] [L0 0(1.80x, 1.79x)] [L1 0(1.80x, 1.79x)] [OUT_PIC_SIZE   256,    96][:,(unk)] 
+
+ Total Time:        0.201 sec.
+
+[11/21 15:01:51 main_decoder]: [working_dir] Inner decoding done. Time = 156.01(s)
+[11/21 15:01:51 main_decoder]: Post-inner processing file: logs/runs/remote-inference-video/vcmrs_video_1_qp22_skip1_preset_slow/SFUHW/video_1_skip1/qp22/codec_output/video_1_skip1_qp22_768x432_10fps_10bit_p420.bin
+[11/21 15:01:54 main_decoder]: ==========================================================decoder spatial resampling process start!==================================================================================
+[11/21 15:02:02 main_decoder]: 12tap/6tap sr process was applied. Time: 7.7347986698150635
+[11/21 15:02:04 main_decoder]: ######decoder colorize process###########
+[11/21 15:02:04 main_decoder]: VCMRS Colorizer decoding: period: 20
+[11/21 15:02:04 main_decoder]: VCMRS Colorizer decoding: num: 1
+[11/21 15:02:04 main_decoder]: ######decode temporal process###########
+[11/21 15:02:05 main_decoder]: Temporal interpolation model loaded.
+[11/21 15:02:12 main_decoder]: FramesToBeRecon: 8
+[11/21 15:02:12 main_decoder]: Temporal decoding completed in 7.992260694503784 seconds
+[11/21 15:02:12 main_decoder]: ==========================================================decoder truncation process start!==================================================================================
+[11/21 15:02:12 main_decoder]: bit_depth_shift_flag is: 1
+[11/21 15:02:12 main_decoder]: bit_depth_shift_luma is: 1
+[11/21 15:02:12 main_decoder]: bit_depth_shift_chroma is: 0
+[11/21 15:02:12 main_decoder]: bit_depth_luma_enhance is: 0
+[11/21 15:02:13 main_decoder]: ================================= complete truncation =================================
+[11/21 15:02:13 main_decoder]: Decoding completed in 178.36238145828247 seconds

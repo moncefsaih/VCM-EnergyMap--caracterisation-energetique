@@ -1,0 +1,4 @@
+stage,n_steps,wall_duration_s,hwinfo_covered_duration_s,energy_total_J,energy_net_J,idle_power_w
+decode,1,87.0,86.469,1443.7803351340292,1288.136135381222,1.8
+encode,1,135.0,133.773,2073.5305435885193,1832.7391440142392,1.8
+nn_task,8,68.0,59.366,905.5742424484491,798.7154429908991,1.8

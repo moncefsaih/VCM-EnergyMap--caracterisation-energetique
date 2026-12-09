@@ -1,0 +1,43 @@
+project: VCM-EnergyMap
+corpus:
+  sequences: [video_1, video_2, video_3]
+  duration_sec: 1.6
+  source_fps: 10
+  n_src_frames: 16
+  annotation_format: COCO
+
+fixed_pipeline:
+  framework: CompressAI-Vision / VCMRS
+  inner_codec: VTM
+  cli_flags: ["--InnerCodec VTM", "--NnlfSwitch Bypass"]
+  input_pixel_format: YUV 4:2:0 10-bit
+  reconstructed_format: PNG (RGB 8-bit)
+  task_model: faster_rcnn_X_101_32x8d_FPN_3x
+  evaluation_metric: COCO AP (IoU=0.50:0.95)
+
+controlled_factors:
+  baseline_uncmp:
+    mode: Bypass
+    n_proc_frames: 8
+    resolution: [768, 432]
+  phase_1_temporal_sampling:
+    coding_structure: LowDelay
+    resolution: [768, 432]
+    n_proc_frames_options: [16, 8]
+    qp_values: [22, 32, 42]
+  phase_2_multiparameter_skip1:
+    n_proc_frames: 8
+    effective_fps: 5
+    coding_structures: [LowDelay, RandomAccess, AllIntra]
+    resolutions:
+      - [768, 432]
+      - [384, 216]
+    qp_values: [22, 32, 42]
+
+energy_protocol:
+  sensor_tool: HWiNFO
+  metric: "CPU Package Power [W]"
+  windows_wsl_clock_offset_hours: -1
+  integration_method: trapezoidal
+  baseline_static_power_W: 1.74
+  measured_stages: [encode, decode, nn_task]

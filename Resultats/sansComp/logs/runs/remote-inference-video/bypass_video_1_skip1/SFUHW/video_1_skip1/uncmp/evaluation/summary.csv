@@ -1,0 +1,2 @@
+Dataset,fps,num_of_coded_frame,qp,bitrate (kbps),end_accuracy,encode,decode,nn_task
+video_1_skip1_768x432_10,10,8,uncmp,26542.08,39.77355003541877,0.008804995000218696,0.016073591000122178,81.5683863309996

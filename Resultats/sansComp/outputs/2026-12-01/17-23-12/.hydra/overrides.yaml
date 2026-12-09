@@ -1,0 +1,7 @@
+- codec=default
+- misc.device.nn_parts=cpu
+- ++evaluator.overwrite_results=True
+- codec.experiment=_video_1_skip1
+- dataset.config.root=/mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_1_skip1
+- dataset.config.dataset_name=video_1_skip1
+- dataset.config.annotation_file=/mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_1_skip1/annotations.json

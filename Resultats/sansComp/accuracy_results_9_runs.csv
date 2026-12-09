@@ -1,0 +1,4 @@
+log_file,dataset,fps,num_of_coded_frame,qp,bitrate_kbps,avg_bpp,end_accuracy,encode,decode,nn_task
+logs/video_1_skip1_uncmp_run1.log,video_1_skip1_768x432_10,10,8,uncmp,26542.1,8.000006,39.7736,0.008805,0.0160736,81.5684
+logs/video_2_skip1_uncmp_run1.log,video_2_skip1_768x432_10,10,8,uncmp,26542.1,8.000006,43.4847,0.0104365,0.0243556,80.2183
+logs/video_3_skip1_uncmp_run1.log,video_3_skip1_768x432_10,10,8,uncmp,26542.1,8.000006,40.113,0.0099662,0.0194932,80.3146

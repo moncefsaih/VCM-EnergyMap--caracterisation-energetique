@@ -1,0 +1,9 @@
+file_name,height,width,image_id,qp,bytes,coded_order,org_input_size,total_pixels
+frame_0033.jpg,432,768,1,uncmp,331776,0,432x768,331776
+frame_0035.jpg,432,768,3,uncmp,331776,1,432x768,331776
+frame_0037.jpg,432,768,5,uncmp,331776,2,432x768,331776
+frame_0039.jpg,432,768,7,uncmp,331776,3,432x768,331776
+frame_0041.jpg,432,768,9,uncmp,331776,4,432x768,331776
+frame_0043.jpg,432,768,11,uncmp,331776,5,432x768,331776
+frame_0045.jpg,432,768,13,uncmp,331776,6,432x768,331776
+frame_0047.jpg,432,768,15,uncmp,331776,7,432x768,331776

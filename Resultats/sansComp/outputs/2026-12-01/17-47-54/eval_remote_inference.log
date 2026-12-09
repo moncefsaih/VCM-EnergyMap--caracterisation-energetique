@@ -1,0 +1,47 @@
+[2026-12-01 17:48:00,505][detectron2.checkpoint.detection_checkpoint][INFO] - [DetectionCheckpointer] Loading from /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/compressai_vision/model_wrappers/../../weights/detectron2/COCO-Detection/faster_rcnn_X_101_32x8d_FPN_3x/139173657/model_final_68b088.pkl ...
+[2026-12-01 17:48:00,507][fvcore.common.checkpoint][INFO] - [Checkpointer] Loading from /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/compressai_vision/model_wrappers/../../weights/detectron2/COCO-Detection/faster_rcnn_X_101_32x8d_FPN_3x/139173657/model_final_68b088.pkl ...
+[2026-12-01 17:48:08,903][fvcore.common.checkpoint][INFO] - Reading a file from 'Detectron2 Model Zoo'
+[2026-12-01 17:48:09,097][detectron2.data.datasets.coco][INFO] - Loaded 8 images in COCO format from /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_3_skip1/annotations.json
+[2026-12-01 17:48:09,103][Detectron2Dataset][INFO] - "video_3_skip1" successfully registred.
+[2026-12-01 17:48:09,105][detectron2.data.common][INFO] - Serializing the dataset using: <class 'detectron2.data.common._TorchSerializedList'>
+[2026-12-01 17:48:09,107][detectron2.data.common][INFO] - Serializing 8 elements to byte tensors and concatenating them all ...
+[2026-12-01 17:48:09,109][detectron2.data.common][INFO] - Serialized dataset takes 0.01 MiB
+[2026-12-01 17:48:09,112][detectron2.data.dataset_mapper][INFO] - [DatasetMapper] Augmentations used in inference: [ResizeShortestEdge(short_edge_length=(800, 800), max_size=1333, sample_style='choice')]
+[2026-12-01 17:48:09,136][COCOEVal][INFO] - creating output folder: logs/runs/remote-inference-video/bypass_video_3_skip1/SFUHW/video_3_skip1/uncmp/evaluation
+[2026-12-01 17:48:09,561][VideoRemoteInference][INFO] - creating output folder: logs/runs/remote-inference-video/bypass_video_3_skip1/SFUHW/video_3_skip1/uncmp/codec_output
+[2026-12-01 17:48:58,737][compressai_vision.run.eval_remote_inference][INFO] -                 
+ ============================================================                
+ Pipeline                   : VideoRemoteInference                          
+ Vision Model               : faster_rcnn_X_101_32x8d_FPN_3x                
+  -- Cfg                    : /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/sansComp/models/detectron2/configs/COCO-Detection/faster_rcnn_X_101_32x8d_FPN_3x.yaml                
+  -- Weights                : /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/sansComp/weights/detectron2/COCO-Detection/faster_rcnn_X_101_32x8d_FPN_3x/139173657/model_final_68b088.pkl                
+ Codec                      : Bypass                                        
+  -- Counted # CPUs for use : 8                
+  -- Enc. Only              : False                 
+  -- Dec. Only              : False                 
+  -- Output Dir             : /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/sansComp/logs/runs/remote-inference-video/bypass_video_3_skip1/SFUHW/video_3_skip1/uncmp/codec_output                 
+  -- Skip N-Frames          : 0                 
+  -- # Frames To Be Coded   : -1                 
+  -- Bitstream              : default.bin.bin                 
+ Dataset                    : video_3_skip1                 
+  -- Data                   : /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_3_skip1/images                 
+  -- Annotation             : /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_3_skip1/annotations.json                 
+  -- SEQ-INFO               : /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/data/testF/video_3_skip1/seqinfo.ini                 
+ Evaluator                  : COCOEVal                                      
+  -- DataCatalog            : SFUHW                 
+  -- Output Dir             : /mnt/c/SDA/M3/TDM/projets-vcm/CompressAI-Vision/sansComp/logs/runs/remote-inference-video/bypass_video_3_skip1/SFUHW/video_3_skip1/uncmp/evaluation                 
+  -- Output file            : COCOEVal_on_SFUHW_video_3_skip1                 
+
+    
+[2026-12-01 17:48:59,686][VideoRemoteInference][INFO] - Processing remote NN
+[2026-12-01 17:50:20,737][detectron2.evaluation.coco_evaluation][INFO] - Preparing results for COCO format ...
+[2026-12-01 17:50:20,739][detectron2.evaluation.coco_evaluation][INFO] - Saving results to ./logs/runs/remote-inference-video/bypass_video_3_skip1/SFUHW/video_3_skip1/uncmp/evaluation/coco_instances_results.json
+[2026-12-01 17:50:20,762][detectron2.evaluation.coco_evaluation][INFO] - Evaluating predictions with official COCO API...
+[2026-12-01 17:50:21,076][detectron2.evaluation.coco_evaluation][INFO] - Evaluation results for bbox: 
+|   AP   |  AP50  |  AP75  |  APs   |  APm   |  APl   |
+|:------:|:------:|:------:|:------:|:------:|:------:|
+| 40.113 | 76.534 | 42.591 | 15.246 | 53.522 | 67.782 |
+[2026-12-01 17:50:21,079][detectron2.evaluation.coco_evaluation][INFO] - Per-category bbox AP: 
+| category   | AP     | category   | AP     | category   | AP   |
+|:-----------|:-------|:-----------|:-------|:-----------|:-----|
+| person     | 22.423 | car        | 57.803 | bicycle    | nan  |

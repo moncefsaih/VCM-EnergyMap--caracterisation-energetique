@@ -1,0 +1,11 @@
+timestamp,sequence,qp,stage,start_time,end_time,wall_duration_s
+2026-12-01T17:48:59,video_3_skip1,uncmp,encode,17:48:59,17:48:59,0.000388
+2026-12-01T17:48:59,video_3_skip1,uncmp,decode,17:48:59,17:48:59,0.000227
+2026-12-01T17:49:10,video_3_skip1,uncmp,nn_task,17:49:00,17:49:10,10.553492
+2026-12-01T17:49:20,video_3_skip1,uncmp,nn_task,17:49:10,17:49:20,9.852989
+2026-12-01T17:49:30,video_3_skip1,uncmp,nn_task,17:49:20,17:49:30,9.841151
+2026-12-01T17:49:40,video_3_skip1,uncmp,nn_task,17:49:30,17:49:40,9.833090
+2026-12-01T17:49:50,video_3_skip1,uncmp,nn_task,17:49:40,17:49:50,9.809534
+2026-12-01T17:50:00,video_3_skip1,uncmp,nn_task,17:49:50,17:50:00,10.004922
+2026-12-01T17:50:10,video_3_skip1,uncmp,nn_task,17:50:00,17:50:10,9.805072
+2026-12-01T17:50:20,video_3_skip1,uncmp,nn_task,17:50:10,17:50:20,10.014144

@@ -39,13 +39,9 @@ Le pipeline expérimental enchaîne quatre étapes séquentielles instrumentées
   * `RA_inner.ini` & `AI_e2e.ini` : profils de configuration Random Access et All-Intra (`VCM-RS v0.12`).
 * **`data/annotations/`** : annotations vérité-terrain au format COCO (`.json`).
 * **`paper/VCM_EnergyMap.pdf`** : manuscrit complet de l'étude (17 pages).
-* **`Resultats/`** : résultats bruts et agrégés (`.csv`, `.log`, figures et scripts dédiés par campagne) :
+* **`Resultats/`** : deux campagnes représentatives complètes (`.csv`, `.log`, figures et scripts locaux associés ; l'intégralité des 21 points de fonctionnement est synthétisée dans `paper/VCM_EnergyMap.pdf`) :
   * `sansComp/` : référence sans compression (`Bypass` / `codec=default`, $8$ trames `skip 1`, $768\times 432$).
-  * `LD1/` à `LD4/` : Phase 1 — `LowDelay` pleine cadence ($16$ trames) et évaluation des presets (`medium`, `slow`).
-  * `LD_skip_1/` à `LD_skip_3/` : `LowDelay` sous-échantillonné temporellement (`skip 1`, $8$ trames, $768\times 432$).
-  * `LD_resol_1/` à `LD_resol_3/` : `LowDelay` demi-résolution spatiale ($384\times 216$, `skip 1`).
-  * `RA_skip_1/` & `RA_resol_1/` : `RandomAccess` (`RA_inner.ini`) pleine et demi-résolution.
-  * `AI_skip_1/` & `AI_resol_1/` : `AllIntra` (`AI_e2e.ini`) pleine et demi-résolution.
+  * `LD_skip_2/` : campagne compressée `LowDelay` sous-échantillonnée temporellement (`skip 1`, $8$ trames à $5\text{ fps}$, $768\times 432$, $\text{QP} \in \{22, 32, 42\}$, presets `medium`/`slow`).
 * **`scripts/`** : les 13 scripts Python de préparation, métrologie énergétique et visualisation :
   * `make_skip1_yuv.py` : sous-échantillonnage temporel des séquences YUV (`skip 1` : $16 \rightarrow 8$ trames).
   * `make_skip1_dataset.py` : adaptation et filtrage des annotations COCO pour le mode `skip 1`.
